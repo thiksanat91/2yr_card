@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+    /* border: 1px solid red; */
+    font-family:sans-serif;
+}
+
+
+
+
+.container{
+    background-color: rgb(233, 233, 234);
+    border-radius: 4px;
+    padding: 8px;
+    margin-left:auto;
+    margin-right:auto;
+    width: 200px;
+}
+
+.chip{
+    width: fit-content;
+    background-color: rgb(22, 185, 185);
+    padding: 3px 10px;
+    font-size:10px;
+}
+
+.img-adj{
+    width: 40%;
+    display:block;
+    margin:0 auto;
+}
+.product-name{
+    font-size: 20px;
+    font-weight: bolder;
+       
+}
+.desc{
+    font-size: 10px;
+    color:gray;
+    margin-top: 10px;
+
+}
+.price{
+    font-weight: bold
+}
+.btn{
+    background-color: rgb(233, 233, 234);
+    border:none;
+    padding:5px 10px;
+    color: rgb(22, 185, 185);
+    border-radius:3px;
+    font: size 12px;
+}
+.btn-purple{
+    text-align: center;
+}
+
+.btn-purple{
+    background-color:blueviolet;color:white;
+
+}
+
+
