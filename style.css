@@ -1,65 +1,70 @@
 *{
-    margin: 0;
-    padding: 0;
-    font-size: 16px;
-    font-weight: 400;
-    /* border: 1px solid red; */
-    font-family:sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 400;
+  /* border: 1px solid red; */
+  font-family: sans-serif;
 }
 
 
-
-
 .container{
-    background-color: rgb(233, 233, 234);
+    background-color: white;
     border-radius: 4px;
     padding: 8px;
-    margin-left:auto;
-    margin-right:auto;
+    margin-left: auto;
+    margin-right: auto;
     width: 200px;
+    border: 1px solid rgb(9, 9, 9);
+    margin-top: 15px;
+    box-shadow: 0 0 10px black;
 }
 
 .chip{
     width: fit-content;
-    background-color: rgb(22, 185, 185);
+    background: blueviolet;
     padding: 3px 10px;
-    font-size:10px;
+    font-size: 10px;
 }
 
 .img-adj{
     width: 40%;
-    display:block;
-    margin:0 auto;
+    display: block;
+    margin: 0 auto;
+    background-color: gray;
 }
+
 .product-name{
-    font-size: 20px;
-    font-weight: bolder;
-       
+  font-size: 20px;
+  font-weight: bolder;
 }
+
 .desc{
-    font-size: 10px;
-    color:gray;
-    margin-top: 10px;
-
+  font-size: 10px;
+  color: gray;
+ margin-top: 10px;
 }
+
 .price{
-    font-weight: bold
+  /* font-size: 10px; */
+  font-weight: bold;
 }
+
 .btn{
-    background-color: rgb(233, 233, 234);
-    border:none;
-    padding:5px 10px;
-    color: rgb(22, 185, 185);
-    border-radius:3px;
-    font: size 12px;
+  background-color: white;
+  border: none;
+  font-size: 12px;
+  color: gray;
+  border-radius: 3px;
+  padding: 5px 10px;
 }
+
+.btn-container{
+  text-align: center;
+}
+
 .btn-purple{
-    text-align: center;
+  background-color: blueviolet;
+  color: white;
+  
 }
-
-.btn-purple{
-    background-color:blueviolet;color:white;
-
-}
-
-
